@@ -14,6 +14,7 @@ class HaltCode(StrEnum):
     HALT_STAGE3B_REALIZATION_FAILURE = "HALT_STAGE3B_REALIZATION_FAILURE"
     HALT_TIER1_FAILURE = "HALT_TIER1_FAILURE"
     HALT_GPU_PREFLIGHT_REQUIRED = "HALT_GPU_PREFLIGHT_REQUIRED"
+    HALT_STAGE0_MECHANICAL_FAILURE = "HALT_STAGE0_MECHANICAL_FAILURE"
 
 
 class PilotHalt(RuntimeError):
@@ -21,3 +22,10 @@ class PilotHalt(RuntimeError):
         self.code = code
         self.detail = detail
         super().__init__(f"{code.value}: {detail}")
+
+
+class Stage0Failure(PilotHalt):
+    def __init__(self, step: int, quantity: str, detail: str) -> None:
+        self.step = step
+        self.quantity = quantity
+        super().__init__(HaltCode.HALT_STAGE0_MECHANICAL_FAILURE, f"step={step} quantity={quantity}: {detail}")

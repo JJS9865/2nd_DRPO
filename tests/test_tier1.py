@@ -137,9 +137,18 @@ class Tier1Tests(unittest.TestCase):
     def test_010_rng_snapshot_and_serialization(self) -> None:
         streams=RNGStreams.derive(123); self.assertEqual(tuple(streams.spawn_keys),STREAM_ORDER); replay_before=copy.deepcopy(streams["replay"].bit_generator.state); _=streams["diagnostic_batch"].integers(0,100,size=30); self.assertEqual(replay_before,streams["replay"].bit_generator.state)
         replay=ReplayBuffer(2,1,capacity=8); [replay.add(np.array([i,i+1]),np.array([0.]),np.array([i+1,i+2]),float(i),False,streams["geo_mask"]) for i in range(4)]
-        geo=GeometryTrainer(GeometryEnsemble(2,1,n_geo=3,hidden_dim=4).double(),"shadow"); tmp=ARTIFACTS/"serialization_smoke.pt"; save_checkpoint(tmp,base_state={"x":torch.tensor([1.])},geometry_state=geo.state_dict(),replay_state=replay.state_dict(),rng_state=streams.state_dict(),metadata={"branch":"shadow"}); loaded=load_checkpoint(tmp); self.assertEqual(loaded["metadata"]["branch"],"shadow"); self.assertTrue(np.array_equal(loaded["replay"]["transition_ids"],replay.transition_ids))
+        geo=GeometryTrainer(GeometryEnsemble(2,1,n_geo=3,hidden_dim=4).double(),"shadow")
+        with tempfile.TemporaryDirectory(prefix="drpo-tier1-serialization-") as temporary_directory:
+            checkpoint=Path(temporary_directory)/"serialization_smoke.pt"
+            save_checkpoint(checkpoint,base_state={"x":torch.tensor([1.])},geometry_state=geo.state_dict(),replay_state=replay.state_dict(),rng_state=streams.state_dict(),metadata={"branch":"shadow"})
+            loaded=load_checkpoint(checkpoint)
+            self.assertEqual(loaded["metadata"]["branch"],"shadow")
+            self.assertTrue(np.array_equal(loaded["replay"]["transition_ids"],replay.transition_ids))
+            self.assertTrue(torch.equal(loaded["base"]["x"],torch.tensor([1.])))
+            self.assertEqual(loaded["geometry"]["branch"],"shadow")
+            self.assertEqual(set(loaded["rng"]),set(STREAM_ORDER))
         manifest=ARTIFACTS/"diagnostic_manifest_smoke.json"; save_diagnostic_manifest(manifest,np.array([3,1,2]),step=5000,seed=10,kind="periodic"); self.assertEqual(load_diagnostic_manifest(manifest)["transition_ids"],[3,1,2])
-        record("T1_FROZEN_SNAPSHOT_RNG", "Checkpoint/diagnostic snapshot, RNG isolation, and fixed seed derivation order", {"stream_order":list(streams.spawn_keys),"replay_rng_unchanged":True,"checkpoint_loaded":True}, {"stream_order":list(STREAM_ORDER),"replay_rng_unchanged":True},123,str(tmp.relative_to(ROOT)))
+        record("T1_FROZEN_SNAPSHOT_RNG", "Checkpoint/diagnostic snapshot, RNG isolation, and fixed seed derivation order", {"stream_order":list(streams.spawn_keys),"replay_rng_unchanged":True,"checkpoint_loaded":True,"checkpoint_storage":"temporary_directory","base_state_equal":True,"geometry_branch_equal":True,"replay_ids_equal":True,"rng_keys_equal":True}, {"stream_order":list(STREAM_ORDER),"replay_rng_unchanged":True,"checkpoint_loaded":True},123,"artifacts/tier1/tier1_report.yaml")
 
     def test_011_recursive_contract_and_skip(self) -> None:
         torch.manual_seed(2); ensemble=GeometryEnsemble(2,1,n_geo=3,hidden_dim=4).double(); trainer=GeometryTrainer(ensemble,"recursive",tau=.005,policy_freq=2); states=torch.randn(4,2); actions=torch.randn(4,1); target=torch.randn(4,1); masks=torch.tensor([0b110,0b110,0b010,0b100],dtype=torch.uint16)
