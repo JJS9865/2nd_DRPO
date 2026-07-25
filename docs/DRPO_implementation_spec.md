@@ -5,8 +5,14 @@
 **Fields the user supplies:** 
 official TD3 repository URL and pinned commit hash, conda/environment specification, exact `Walker2d-v?` / `Ant-v?` version strings. Marked `[USER-SUPPLIED]`.
 
-**Reference substrate.** 
-The reference base implementation is the user-maintained Gymnasium port located at ./original_td3, derived from sfujim/TD3. The port may remove unused DDPG variants and replace legacy Gym API usage with Gymnasium-compatible behavior. The TD3 actor, critic, target construction, optimization equations, update cadence, and evaluation semantics are frozen to the locally pinned commit recorded in environment_manifest.yaml. After the manifest is approved, changes to this reference require a new commit and regeneration of the environment manifest.
+**Reference substrate.**
+The reference base implementation is the user-maintained Gymnasium TD3 port located at `./original_td3`, derived from `sfujim/TD3`.
+
+The unused DDPG and OurDDPG variants are deliberately excluded. The reference is pinned by a parent-repository Git commit together with the `original_td3` subtree path.
+
+The pinned local reference is authoritative for actor/critic architecture, TD3 optimization behavior, update cadence, target-network behavior, evaluation semantics, and command-line defaults.
+
+After the environment manifest is approved, any change to the `original_td3` subtree requires a new source commit and regeneration of the environment manifest.
 
 **Binding-defaults principle.** Numeric defaults in this document (steps, seeds, cadence, batch sizes, thresholds) are binding for the reference pilot as written. Any compute-budget override must be written into a new frozen run manifest **before** the affected stage begins; once a stage has started, its steps, seeds, diagnostic cadence, batch sizes, and thresholds cannot be changed mid-run. "Adjustable for compute budget" elsewhere in this document means adjustable *at manifest-freeze time*, not during execution or after seeing partial results.
 

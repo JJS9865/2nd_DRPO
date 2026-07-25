@@ -7,8 +7,6 @@ import sys
 
 import utils
 import TD3
-import OurDDPG
-import DDPG
 
 
 # Runs policy for X episodes and returns average reward
@@ -50,7 +48,7 @@ def save_evaluations(file_name, timesteps, evaluations):
 if __name__ == "__main__":
 	
 	parser = argparse.ArgumentParser()
-	parser.add_argument("--policy", default="TD3")                  # Policy name (TD3, DDPG or OurDDPG)
+	parser.add_argument("--policy", default="TD3", choices=["TD3"]) # This reference is TD3-only
 	parser.add_argument("--env", default="HalfCheetah-v4")          # Gymnasium environment name
 	parser.add_argument("--seed", default=0, type=int)              # Sets Gym, PyTorch and Numpy seeds
 	parser.add_argument("--start_timesteps", default=25e3, type=int)# Time steps initial random policy is used
@@ -105,17 +103,11 @@ if __name__ == "__main__":
 		"tau": args.tau,
 	}
 
-	# Initialize policy
-	if args.policy == "TD3":
-		# Target policy smoothing is scaled wrt the action scale
-		kwargs["policy_noise"] = args.policy_noise * max_action
-		kwargs["noise_clip"] = args.noise_clip * max_action
-		kwargs["policy_freq"] = args.policy_freq
-		policy = TD3.TD3(**kwargs)
-	elif args.policy == "OurDDPG":
-		policy = OurDDPG.DDPG(**kwargs)
-	elif args.policy == "DDPG":
-		policy = DDPG.DDPG(**kwargs)
+	# Initialize TD3 policy. Target policy smoothing is scaled wrt the action scale.
+	kwargs["policy_noise"] = args.policy_noise * max_action
+	kwargs["noise_clip"] = args.noise_clip * max_action
+	kwargs["policy_freq"] = args.policy_freq
+	policy = TD3.TD3(**kwargs)
 
 	if args.load_model != "":
 		policy_file = file_name if args.load_model == "default" else args.load_model
