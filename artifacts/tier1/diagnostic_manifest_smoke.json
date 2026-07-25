@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "step": 5000,
+  "seed": 10,
+  "kind": "periodic",
+  "transition_ids": [
+    3,
+    1,
+    2
+  ]
+}

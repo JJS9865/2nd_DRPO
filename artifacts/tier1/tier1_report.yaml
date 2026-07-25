@@ -1,0 +1,414 @@
+{
+  "format_version": 1,
+  "tier": "Tier 1",
+  "overall_status": "PASS",
+  "aggregate_pass_rate_used": false,
+  "all_items_must_pass": true,
+  "approved_manifest_sha256": "be7c88666e022b7ff593857b14e4d7921f7be5555842b0620a1190c508bc1064",
+  "test_command": "PYTHONDONTWRITEBYTECODE=1 conda run -n jiseok python scripts/run_tier1.py",
+  "unittest_summary": {
+    "tests_run": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "results": [
+    {
+      "test_identifier": "T1_ARM_SPECIFIC_MARGINS",
+      "requirement": "Isotropic and anisotropic realized margins use correct norms",
+      "status": "PASS",
+      "measured_value": {
+        "M_I": -0.026491106406735215,
+        "M_R": -0.06733200530681516
+      },
+      "threshold": "exact formulas",
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_BOOTSTRAP_PROCESS_REPRODUCIBILITY",
+      "requirement": "Insertion masks reproduce across fresh Python processes",
+      "status": "PASS",
+      "measured_value": "[939, 1019, 1022, 1023, 511, 1023, 951, 504, 927, 1015, 510, 255, 431, 975, 1023, 951, 1007, 927, 974, 510]",
+      "threshold": "[939, 1019, 1022, 1023, 511, 1023, 951, 504, 927, 1015, 510, 255, 431, 975, 1023, 951, 1007, 927, 974, 510]",
+      "seed_or_fixture_range": 77,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_BOUNDARY_NEIGHBORHOOD",
+      "requirement": "rho- active; rho0 and rho+ inactive",
+      "status": "PASS",
+      "measured_value": [
+        true,
+        false,
+        false
+      ],
+      "threshold": [
+        true,
+        false,
+        false
+      ],
+      "seed_or_fixture_range": "epsilon_bnd=1e-6",
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_DREL_LAMBDA_INDEPENDENCE",
+      "requirement": "D_rel uses raw covariance while direction cosine can change",
+      "status": "PASS",
+      "measured_value": {
+        "drel_difference": 0.0,
+        "cosine_difference": 0.22017151296918025
+      },
+      "threshold": {
+        "drel_difference": 0,
+        "cosine_difference": ">0"
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_EPSILON_SCALE_FILTER",
+      "requirement": "epsilon-scale fit excludes N_valid<n_min",
+      "status": "PASS",
+      "measured_value": 2e-06,
+      "threshold": 2e-06,
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_EXACT_GATE_BOUNDARY",
+      "requirement": "Same stored sqrt(T_R) gives inactive equality tie-break",
+      "status": "PASS",
+      "measured_value": {
+        "active": false,
+        "delta_norm": 0.0
+      },
+      "threshold": {
+        "active": false,
+        "delta_norm": 0
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_EXECUTION_FILTER",
+      "requirement": "Infeasible active displacement is not clipped/executed and is excluded from realization metrics",
+      "status": "PASS",
+      "measured_value": {
+        "delta_op_norm": 0.1,
+        "delta_exec_norm": 0.0,
+        "metric_count": 1
+      },
+      "threshold": {
+        "delta_op": ">0",
+        "delta_exec": 0,
+        "metric_count": 1
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_FROZEN_SNAPSHOT_RNG",
+      "requirement": "Checkpoint/diagnostic snapshot, RNG isolation, and fixed seed derivation order",
+      "status": "PASS",
+      "measured_value": {
+        "stream_order": [
+          "actor_init",
+          "base_init",
+          "geo_init",
+          "geo_mask",
+          "geo_subset",
+          "replay",
+          "td3_target_noise",
+          "env_exploration",
+          "env_reset",
+          "eval_env",
+          "diagnostic_batch",
+          "calibration_batch"
+        ],
+        "replay_rng_unchanged": true,
+        "checkpoint_loaded": true
+      },
+      "threshold": {
+        "stream_order": [
+          "actor_init",
+          "base_init",
+          "geo_init",
+          "geo_mask",
+          "geo_subset",
+          "replay",
+          "td3_target_noise",
+          "env_exploration",
+          "env_reset",
+          "eval_env",
+          "diagnostic_batch",
+          "calibration_batch"
+        ],
+        "replay_rng_unchanged": true
+      },
+      "seed_or_fixture_range": 123,
+      "relevant_artifact_path": "artifacts/tier1/serialization_smoke.pt",
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_GATE_AND_IDENTITY_LIMIT",
+      "requirement": "Strict gate, gate fail, and R=I isotropic limit",
+      "status": "PASS",
+      "measured_value": {
+        "active": true,
+        "failed_active": false,
+        "identity_error": 0.0
+      },
+      "threshold": {
+        "identity_error": 1e-12
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_GRADIENT_SHAPE_DEGENERACY",
+      "requirement": "Per-critic gradients have [N_G,B,d_a] and are nonidentical",
+      "status": "PASS",
+      "measured_value": {
+        "shape": [
+          10,
+          5,
+          2
+        ],
+        "max_variance": 0.0033175448125540544
+      },
+      "threshold": {
+        "shape": [
+          10,
+          5,
+          2
+        ],
+        "max_variance": ">0"
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_IDENTICAL_GRADIENT_COLLAPSE",
+      "requirement": "Identical gradients fail raw scale at construction step 2",
+      "status": "PASS",
+      "measured_value": "raw_scale_collapse",
+      "threshold": "raw_scale_collapse",
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_MATCHED_RATE_DISCRETE",
+      "requirement": "Discrete empirical threshold search is deterministic",
+      "status": "PASS",
+      "measured_value": {
+        "threshold": 1023.5,
+        "achieved_rate": 0.5001627604166666,
+        "target_rate": 0.5,
+        "candidate_count": 4097
+      },
+      "threshold": {
+        "threshold": 1023.5,
+        "achieved_rate": 0.5001627604166666,
+        "target_rate": 0.5,
+        "candidate_count": 4097
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_NUMERICAL_EDGE_CASES",
+      "requirement": "Zero/NaN/rank-deficient and actor full-minibatch behavior",
+      "status": "PASS",
+      "measured_value": {
+        "actor_loss": 0.125,
+        "nan_excluded_n_valid": 9,
+        "rank_deficient_repaired": true
+      },
+      "threshold": {
+        "actor_loss": 0.125,
+        "nan_excluded_n_valid": 9,
+        "rank_deficient_repaired": true
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_N_VALID_BELOW_TWO",
+      "requirement": "N_valid<2 avoids covariance division",
+      "status": "PASS",
+      "measured_value": "n_valid_below_2",
+      "threshold": "n_valid_below_2",
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_N_VALID_DENOMINATOR",
+      "requirement": "N_valid<n_min invalid and covariance denominator uses N_valid-1",
+      "status": "PASS",
+      "measured_value": {
+        "n_valid": 7,
+        "max_error": 0.0,
+        "low_valid": false
+      },
+      "threshold": {
+        "max_error": 1e-12,
+        "low_valid": false
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_RAW_VALID_LAMBDA_INDEPENDENCE",
+      "requirement": "v_raw depends only on N_valid and raw scale",
+      "status": "PASS",
+      "measured_value": [
+        true,
+        true
+      ],
+      "threshold": [
+        true,
+        true
+      ],
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_RECURSIVE_TARGET_CONTRACT",
+      "requirement": "Recursive subset, per-critic skip, Polyak coefficient/cadence/order",
+      "status": "PASS",
+      "measured_value": {
+        "skipped_critic_0": true,
+        "update_at_1": false,
+        "update_at_2": true,
+        "polyak_max_error": 0.0,
+        "subset": [
+          1,
+          2
+        ]
+      },
+      "threshold": {
+        "update_at_1": false,
+        "update_at_2": true,
+        "polyak_max_error": 1e-14
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_REJECTION_RATE_DENOMINATORS",
+      "requirement": "Rates use total N except q_reject uses active count and arm max propagates undefined",
+      "status": "PASS",
+      "measured_value": {
+        "q_valid": 0.75,
+        "q_active": 0.5,
+        "q_exec": 0.25,
+        "q_reject": 0.5,
+        "arm_max": 0.2,
+        "undefined_max": null
+      },
+      "threshold": {
+        "q_valid": 0.75,
+        "q_active": 0.5,
+        "q_exec": 0.25,
+        "q_reject": 0.5
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_RELATIVE_FLOOR_RECONSTRUCTION",
+      "requirement": "Pre-resymmetrization floored covariance is symmetric",
+      "status": "PASS",
+      "measured_value": 2.7755575615628914e-17,
+      "threshold": 1e-12,
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_S1",
+      "requirement": "Complete S1 quadratic-oracle suite",
+      "status": "PASS",
+      "measured_value": {
+        "cases": 300,
+        "max_analytic_solver_error": 2.0711292680886118e-09,
+        "max_constraint_residual": 1.6653345369377348e-16,
+        "max_calibration_violation": 0.0,
+        "max_linear_bound_violation": 0.0,
+        "max_finite_bound_violation": 0.0,
+        "max_gain_identity_error": 2.886579864025407e-15,
+        "boundary_neighborhood_all_pass": true
+      },
+      "threshold": {
+        "all_errors_max": 1e-08,
+        "cases": 300
+      },
+      "seed_or_fixture_range": "1000-1099 x dimensions {2,4,8}",
+      "relevant_artifact_path": "artifacts/tier1/s1_cases.json",
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_S2",
+      "requirement": "Complete S2 common-bias invisibility and pooled-calibration stress suite",
+      "status": "PASS",
+      "measured_value": {
+        "passing_repetitions_by_dimension": {
+          "2": 20,
+          "8": 20
+        },
+        "max_covariance_error": 2.0816681711721685e-17
+      },
+      "threshold": {
+        "passing_repetitions_each_dimension": ">=18/20",
+        "covariance_error": 1e-10
+      },
+      "seed_or_fixture_range": "2000-2019 x dimensions {2,8}",
+      "relevant_artifact_path": "artifacts/tier1/s2_repetitions.json",
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_SAFE_DIVISION_UNDEFINED",
+      "requirement": "Degenerate diagnostics are undefined, not zero",
+      "status": "PASS",
+      "measured_value": {
+        "kappa": null,
+        "cosine": null
+      },
+      "threshold": {
+        "kappa": null,
+        "cosine": null
+      },
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    },
+    {
+      "test_identifier": "T1_SCALE_INVARIANCE",
+      "requirement": "(R,rho,eta) scale transformation preserves displacement",
+      "status": "PASS",
+      "measured_value": 1.3877787807814457e-17,
+      "threshold": 1e-12,
+      "seed_or_fixture_range": null,
+      "relevant_artifact_path": null,
+      "failure_details": null
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+test_001_execution_filter_regression (tests.test_tier1.Tier1Tests.test_001_execution_filter_regression) ... ok
+test_002_exact_gate_and_boundary_neighborhood (tests.test_tier1.Tier1Tests.test_002_exact_gate_and_boundary_neighborhood) ... ok
+test_003_gate_limits_and_scale_invariance (tests.test_tier1.Tier1Tests.test_003_gate_limits_and_scale_invariance) ... ok
+test_004_geometry_validity_and_flooring (tests.test_tier1.Tier1Tests.test_004_geometry_validity_and_flooring) ... ok
+test_005_raw_valid_and_drel_lambda_independence (tests.test_tier1.Tier1Tests.test_005_raw_valid_and_drel_lambda_independence) ... ok
+test_006_margins_and_safe_guards (tests.test_tier1.Tier1Tests.test_006_margins_and_safe_guards) ... ok
+test_007_gradient_shape_and_bootstrap_reproducibility (tests.test_tier1.Tier1Tests.test_007_gradient_shape_and_bootstrap_reproducibility) ... ok
+test_008_rates_epsilon_and_matched_rate (tests.test_tier1.Tier1Tests.test_008_rates_epsilon_and_matched_rate) ... ok
+test_009_actor_loss_and_numerical_edges (tests.test_tier1.Tier1Tests.test_009_actor_loss_and_numerical_edges) ... ok
+test_010_rng_snapshot_and_serialization (tests.test_tier1.Tier1Tests.test_010_rng_snapshot_and_serialization) ... ok
+test_011_recursive_contract_and_skip (tests.test_tier1.Tier1Tests.test_011_recursive_contract_and_skip) ... /home/jiseok/Downloads/2nd_DRPO/tests/test_tier1.py:147: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  expected=[(1-.005)*t+.005*o for t,o in zip(target_before_second,trainer.ensemble.parameters(),strict=True)]; error=max(float((a-b).abs().max()) for a,b in zip(trainer.targets.parameters(),expected,strict=True)); self.assertLessEqual(error,1e-14)
+ok
+test_012_s1_complete (tests.test_tier1.Tier1Tests.test_012_s1_complete) ... /home/jiseok/Downloads/2nd_DRPO/tests/test_tier1.py:158: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  delta=cp.Variable(dim); objective=cp.Maximize(mu_np@delta-rho*cp.norm(L.T@delta,2)); problem=cp.Problem(objective,[cp.sum_squares(L.T@delta)<=eta**2]); value=problem.solve(solver=cp.CLARABEL,tol_gap_abs=1e-10,tol_feas=1e-10,tol_gap_rel=1e-10,max_iter=500); delta_s=np.asarray(delta.value)
+ok
+test_013_s2_complete (tests.test_tier1.Tier1Tests.test_013_s2_complete) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 4.253s
+
+OK
+

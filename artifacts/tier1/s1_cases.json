@@ -1,0 +1,2402 @@
+[
+  {
+    "seed": 1000,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.0485745605137708e-10,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1001,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 5.510709070819306e-13,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1002,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1003,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.7990057200640877e-11,
+    "constraint_residual": 6.071532165918825e-18
+  },
+  {
+    "seed": 1004,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.4758972649863153e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1005,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.0601362716336946e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1006,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1007,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 6.149192266491355e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1008,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.068875404852676e-09,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1009,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.340391820512234e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1010,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1011,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.6167128746857884e-10,
+    "constraint_residual": 5.204170427930421e-18
+  },
+  {
+    "seed": 1012,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 8.470857348896743e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1013,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.6212311630533294e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1014,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1015,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.6415675202784428e-12,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1016,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 3.636148326879862e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1017,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.265092646342113e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1018,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1019,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.7303451994041836e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1020,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.7192401108599995e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1021,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.017882066002191e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1022,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1023,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.420640771161331e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1024,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.5826261967610833e-09,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1025,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 6.072314058649771e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1026,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1027,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.5080968552027016e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1028,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 7.00716290547021e-10,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1029,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 8.300906847318831e-13,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1030,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1031,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.526074960844781e-10,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1032,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.9784221483298836e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1033,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.0401698055583135e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1034,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1035,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.2564484175303647e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1036,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.1437129849033454e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1037,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.8098950003333594e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1038,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1039,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 7.693945480724551e-11,
+    "constraint_residual": 2.6020852139652106e-18
+  },
+  {
+    "seed": 1040,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.516852754512854e-10,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1041,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.0127273308600548e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1042,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1043,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 4.5194729902942044e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1044,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 5.1560561376007286e-11,
+    "constraint_residual": 2.6020852139652106e-18
+  },
+  {
+    "seed": 1045,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.942568775639705e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1046,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1047,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.7956525155682357e-10,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1048,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 9.993922356343887e-12,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1049,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.7339861071369697e-13,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1050,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1051,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.86016885123297e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1052,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.3108195912335816e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1053,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 6.990721268410146e-13,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1054,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1055,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 9.735015571443739e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1056,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.2121920134333664e-10,
+    "constraint_residual": 9.540979117872439e-18
+  },
+  {
+    "seed": 1057,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 9.480435778290043e-13,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1058,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1059,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.461137098095037e-11,
+    "constraint_residual": 2.6020852139652106e-18
+  },
+  {
+    "seed": 1060,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 4.740775827460908e-10,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1061,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 9.838690552727717e-13,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1062,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1063,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.907219158274302e-12,
+    "constraint_residual": 2.6020852139652106e-18
+  },
+  {
+    "seed": 1064,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 7.855735506545614e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1065,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.479087634671085e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1066,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1067,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.847183848217696e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1068,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.143193955639333e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1069,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.182033423683463e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1070,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1071,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.774364320032532e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1072,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.70481309361648e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1073,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 5.020477648443012e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1074,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1075,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.4437228629548e-10,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1076,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 4.2069980832337706e-10,
+    "constraint_residual": 2.6020852139652106e-18
+  },
+  {
+    "seed": 1077,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.2185117833040432e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1078,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1079,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.10377973322673e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1080,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.3534320886243734e-10,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1081,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.2239325262561196e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1082,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1083,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 8.534933315651472e-10,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1084,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.019194587203458e-10,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1085,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.254753008818768e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1086,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1087,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.2203754673478784e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1088,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 4.8554493758956596e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1089,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 6.429532690564082e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1090,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1091,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.8624352887973714e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1092,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 7.278599944982034e-10,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1093,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.0599990551489984e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1094,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1095,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.2598814193061116e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1096,
+    "dimension": 2,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.539746522093992e-11,
+    "constraint_residual": 8.673617379884035e-19
+  },
+  {
+    "seed": 1097,
+    "dimension": 2,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.6794710242909425e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1098,
+    "dimension": 2,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1099,
+    "dimension": 2,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.4064568953919832e-11,
+    "constraint_residual": 2.6020852139652106e-18
+  },
+  {
+    "seed": 1000,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 3.052486041710267e-11,
+    "constraint_residual": 1.734723475976807e-17
+  },
+  {
+    "seed": 1001,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.568971647593104e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1002,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1003,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.298911144256067e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1004,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.8766600213003812e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1005,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 5.6451485219603516e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1006,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1007,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 7.409722835305388e-11,
+    "constraint_residual": 1.5612511283791264e-17
+  },
+  {
+    "seed": 1008,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 8.443296062310424e-11,
+    "constraint_residual": 1.0408340855860843e-17
+  },
+  {
+    "seed": 1009,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.6146070153143946e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1010,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal_inaccurate",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1011,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.112048562239124e-10,
+    "constraint_residual": 2.949029909160572e-17
+  },
+  {
+    "seed": 1012,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 4.6069453807362493e-10,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1013,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.0284406384502826e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1014,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1015,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.589429309336367e-10,
+    "constraint_residual": 5.551115123125783e-17
+  },
+  {
+    "seed": 1016,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.1728409909927962e-10,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1017,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.4318304132427722e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1018,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1019,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 6.030543842072689e-10,
+    "constraint_residual": 5.204170427930421e-18
+  },
+  {
+    "seed": 1020,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.5861251201343407e-10,
+    "constraint_residual": 5.204170427930421e-18
+  },
+  {
+    "seed": 1021,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.2234002127881316e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1022,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1023,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 4.5448295127314964e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1024,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.9311330312632435e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1025,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.357241449602438e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1026,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1027,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.7550266795396396e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1028,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 5.2927939808711244e-12,
+    "constraint_residual": 8.673617379884035e-18
+  },
+  {
+    "seed": 1029,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.061808656332397e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1030,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1031,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.764206724099495e-10,
+    "constraint_residual": 1.3877787807814457e-17
+  },
+  {
+    "seed": 1032,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 3.2206443068005797e-10,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1033,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.41608720254066e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1034,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1035,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 8.80884254428338e-12,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1036,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 9.268052991728837e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1037,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.6732448626920844e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1038,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1039,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.0001889033949283e-10,
+    "constraint_residual": 5.204170427930421e-18
+  },
+  {
+    "seed": 1040,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 9.503416942280296e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1041,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.4182244416242615e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1042,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1043,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.992455727657273e-10,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1044,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.0711292680886118e-09,
+    "constraint_residual": 3.469446951953614e-17
+  },
+  {
+    "seed": 1045,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.1993174335821017e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1046,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1047,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.3051448810585953e-11,
+    "constraint_residual": 5.204170427930421e-18
+  },
+  {
+    "seed": 1048,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 3.7009395548182056e-11,
+    "constraint_residual": 5.204170427930421e-17
+  },
+  {
+    "seed": 1049,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.045111593945829e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1050,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1051,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.798672487675958e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1052,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 7.884032315885747e-11,
+    "constraint_residual": 5.204170427930421e-18
+  },
+  {
+    "seed": 1053,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.8487354514697556e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1054,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1055,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 8.003683826807162e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1056,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 3.4858838038331896e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1057,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.8614498555435038e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1058,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1059,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 8.596981460051722e-11,
+    "constraint_residual": 5.204170427930421e-18
+  },
+  {
+    "seed": 1060,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 9.307443704642537e-11,
+    "constraint_residual": 3.122502256758253e-17
+  },
+  {
+    "seed": 1061,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.118140364398417e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1062,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1063,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.0034723879902572e-11,
+    "constraint_residual": 6.938893903907228e-18
+  },
+  {
+    "seed": 1064,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.6426915383505047e-11,
+    "constraint_residual": 6.938893903907228e-18
+  },
+  {
+    "seed": 1065,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.939964795462825e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1066,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1067,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.5814101684294997e-10,
+    "constraint_residual": 6.938893903907228e-18
+  },
+  {
+    "seed": 1068,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 3.387606861693371e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1069,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.3535939444367992e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1070,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1071,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.9455603794682474e-11,
+    "constraint_residual": 1.0408340855860843e-17
+  },
+  {
+    "seed": 1072,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.4655007762875982e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1073,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.6949734392124656e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1074,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal_inaccurate",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1075,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 6.648667727482405e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1076,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 9.02530827850967e-12,
+    "constraint_residual": 8.673617379884035e-18
+  },
+  {
+    "seed": 1077,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.852352089610596e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1078,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1079,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.603181641942399e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1080,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.2616764017158175e-10,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1081,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.512239686548796e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1082,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1083,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.7060736157148426e-10,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1084,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 7.711565275236865e-10,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1085,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.3479471094839953e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1086,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1087,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.044176022370948e-12,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1088,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 5.854965123841538e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1089,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.7134989556478344e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1090,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1091,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 4.2801090449628987e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1092,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.4822838229354716e-10,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1093,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.220247743755746e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1094,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1095,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.113285657578956e-10,
+    "constraint_residual": 3.122502256758253e-17
+  },
+  {
+    "seed": 1096,
+    "dimension": 4,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 4.997352531788124e-11,
+    "constraint_residual": 1.734723475976807e-18
+  },
+  {
+    "seed": 1097,
+    "dimension": 4,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.6346958141273854e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1098,
+    "dimension": 4,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1099,
+    "dimension": 4,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.046946028817388e-11,
+    "constraint_residual": 1.0408340855860843e-17
+  },
+  {
+    "seed": 1000,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 5.227754340531021e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1001,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.545348953371363e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1002,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1003,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 6.27207730197199e-11,
+    "constraint_residual": 5.551115123125783e-17
+  },
+  {
+    "seed": 1004,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.1268685984333615e-10,
+    "constraint_residual": 5.204170427930421e-17
+  },
+  {
+    "seed": 1005,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.073308966583615e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1006,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1007,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.2503087454263095e-10,
+    "constraint_residual": 5.204170427930421e-17
+  },
+  {
+    "seed": 1008,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 8.476219726105683e-12,
+    "constraint_residual": 1.0408340855860843e-17
+  },
+  {
+    "seed": 1009,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.529096127033547e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1010,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1011,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.1456802173626102e-10,
+    "constraint_residual": 7.979727989493313e-17
+  },
+  {
+    "seed": 1012,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal_inaccurate",
+    "solver_error": 1.4017231819707376e-11,
+    "constraint_residual": 6.938893903907228e-18
+  },
+  {
+    "seed": 1013,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.437573312905656e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1014,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1015,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 4.1810999107383395e-11,
+    "constraint_residual": 6.591949208711867e-17
+  },
+  {
+    "seed": 1016,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.126898988156881e-11,
+    "constraint_residual": 7.979727989493313e-17
+  },
+  {
+    "seed": 1017,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 5.040734318386073e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1018,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1019,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.422440026350614e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1020,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.14886475069909e-11,
+    "constraint_residual": 8.673617379884035e-17
+  },
+  {
+    "seed": 1021,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.9607497244262084e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1022,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1023,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.690903304156336e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1024,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.910327865483623e-11,
+    "constraint_residual": 5.204170427930421e-17
+  },
+  {
+    "seed": 1025,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.305550636295082e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1026,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1027,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.8408441437856027e-10,
+    "constraint_residual": 3.122502256758253e-17
+  },
+  {
+    "seed": 1028,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.1791978504760436e-10,
+    "constraint_residual": 5.898059818321144e-17
+  },
+  {
+    "seed": 1029,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.8069950309329705e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1030,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1031,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.9178438271392224e-11,
+    "constraint_residual": 1.734723475976807e-17
+  },
+  {
+    "seed": 1032,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 9.193046324185161e-11,
+    "constraint_residual": 5.204170427930421e-17
+  },
+  {
+    "seed": 1033,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.4536920864683699e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1034,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1035,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.196953978270358e-12,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1036,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 9.496348152282508e-12,
+    "constraint_residual": 1.3877787807814457e-17
+  },
+  {
+    "seed": 1037,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.4295509551218127e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1038,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1039,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 5.587941220852599e-11,
+    "constraint_residual": 1.0408340855860843e-17
+  },
+  {
+    "seed": 1040,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 3.400424386512668e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1041,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.760552539595369e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1042,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1043,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.376615653749582e-11,
+    "constraint_residual": 3.122502256758253e-17
+  },
+  {
+    "seed": 1044,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 5.538325353882101e-11,
+    "constraint_residual": 3.122502256758253e-17
+  },
+  {
+    "seed": 1045,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.598236295157581e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1046,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1047,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 7.871858720420732e-11,
+    "constraint_residual": 1.3877787807814457e-17
+  },
+  {
+    "seed": 1048,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 3.667244286020832e-11,
+    "constraint_residual": 3.469446951953614e-17
+  },
+  {
+    "seed": 1049,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.6627069537913e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1050,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1051,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 8.688882946472631e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1052,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 9.021672298104022e-12,
+    "constraint_residual": 1.3877787807814457e-17
+  },
+  {
+    "seed": 1053,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.003280274058273e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1054,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1055,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 6.726869061779439e-12,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1056,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.857514556202204e-11,
+    "constraint_residual": 4.5102810375396984e-17
+  },
+  {
+    "seed": 1057,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.597680274747797e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1058,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1059,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 8.769485138060418e-11,
+    "constraint_residual": 6.938893903907228e-17
+  },
+  {
+    "seed": 1060,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 8.535716577995345e-11,
+    "constraint_residual": 1.6653345369377348e-16
+  },
+  {
+    "seed": 1061,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.55414617748741e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1062,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1063,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 8.500389281351772e-11,
+    "constraint_residual": 1.3877787807814457e-17
+  },
+  {
+    "seed": 1064,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.13039619068445e-11,
+    "constraint_residual": 6.938893903907228e-18
+  },
+  {
+    "seed": 1065,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.326787665040518e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1066,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1067,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.276007077777308e-11,
+    "constraint_residual": 2.7755575615628914e-17
+  },
+  {
+    "seed": 1068,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 5.246891809917997e-11,
+    "constraint_residual": 4.163336342344337e-17
+  },
+  {
+    "seed": 1069,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 3.1512475328269794e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1070,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1071,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 9.906597764341996e-11,
+    "constraint_residual": 4.163336342344337e-17
+  },
+  {
+    "seed": 1072,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.1114054121463823e-11,
+    "constraint_residual": 2.0816681711721685e-17
+  },
+  {
+    "seed": 1073,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.074577721282224e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1074,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1075,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 1.6712938810670153e-09,
+    "constraint_residual": 1.734723475976807e-17
+  },
+  {
+    "seed": 1076,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 5.531517466295099e-10,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1077,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.602600545007525e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1078,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1079,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.8154090997721823e-11,
+    "constraint_residual": 6.938893903907228e-18
+  },
+  {
+    "seed": 1080,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.3729462839128246e-11,
+    "constraint_residual": 1.1796119636642288e-16
+  },
+  {
+    "seed": 1081,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 5.277470936200843e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1082,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1083,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 9.53283008087169e-11,
+    "constraint_residual": 3.122502256758253e-17
+  },
+  {
+    "seed": 1084,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 6.607764335697652e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1085,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 1.4434144595961802e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1086,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1087,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 2.5422663973984072e-11,
+    "constraint_residual": 1.0408340855860843e-17
+  },
+  {
+    "seed": 1088,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 2.6071145242667626e-11,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1089,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.867599866915213e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1090,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal_inaccurate",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1091,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.404726500733091e-11,
+    "constraint_residual": 6.938893903907228e-18
+  },
+  {
+    "seed": 1092,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.0088752055992245e-10,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1093,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 4.785291615152789e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1094,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal_inaccurate",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1095,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 7.32066351982752e-11,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1096,
+    "dimension": 8,
+    "family": 1,
+    "solver_status": "optimal",
+    "solver_error": 1.2594042475555511e-10,
+    "constraint_residual": 3.469446951953614e-18
+  },
+  {
+    "seed": 1097,
+    "dimension": 8,
+    "family": 2,
+    "solver_status": "optimal",
+    "solver_error": 2.8048049433275992e-12,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1098,
+    "dimension": 8,
+    "family": 3,
+    "solver_status": "optimal",
+    "solver_error": 0.0,
+    "constraint_residual": 0.0
+  },
+  {
+    "seed": 1099,
+    "dimension": 8,
+    "family": 4,
+    "solver_status": "optimal",
+    "solver_error": 3.320216324098624e-11,
+    "constraint_residual": 3.469446951953614e-18
+  }
+]
