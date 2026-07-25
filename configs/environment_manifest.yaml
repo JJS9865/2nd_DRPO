@@ -1,17 +1,17 @@
 audit:
   phase: "Phase A - static baseline audit only"
-  generated_at: "2026-07-26T03:54:11+09:00"
+  generated_at: "2026-07-26T04:16:54+09:00"
   timezone: "Asia/Seoul"
   working_directory: "/home/jiseok/Downloads/2nd_DRPO"
-  result: "BLOCKED"
+  source_commit_captured_before_manifest_write: true
+  source_cleanliness_checked_before_manifest_write: true
+  result: "PASS"
   summary: >-
-    The local commit and all pinned TD3 behaviors were inspected successfully, the user-fixed
-    Gymnasium v5 environments passed construction/reset checks, and CVXPY/CLARABEL passed the
-    required smoke solve. The audit remains blocked because original_td3 is not its own Git
-    repository (Git resolves it to the parent workspace), the pinned main.py cannot import due to
-    unconditional imports of removed DDPG modules, the execution context cannot access the expected
-    GPU, and original_td3 contains an untracked __pycache__ directory created during this audit's
-    import check. No training or DRPO implementation work was performed.
+    The parent-commit-and-subtree TD3 reference is pinned and clean, all required static TD3
+    behaviors and evaluation semantics are resolved from committed source, required dependencies
+    import, the fixed Gymnasium v5 environments construct and reset, and the CLARABEL smoke solve
+    is optimal. GPU access is not available from this audit context; it is a deferred hard blocker
+    for Tier 2B and GPU training and does not block this static Phase A manifest.
   post_manifest_authorization: false
 
 specification:
@@ -23,73 +23,72 @@ specification:
   documents:
     implementation_spec:
       path: "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_implementation_spec.md"
-      sha256: "374b1a50e6ecaf781e2661cd99572fd379d98af319e2e81ba68da5d1f863a6fc"
+      sha256: "eb96cbfc7dd3b029ada0dabef38db64c55703221a79d42151f18bd1a97b7db10"
+      clean_at_audit_start: true
     pilot_protocol:
       path: "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_pilot_protocol.md"
       sha256: "9e6d652a2b250c64339b58e51313cace2cca0408edfb522d8139800e64423698"
+      clean_at_audit_start: true
     theory:
       path: "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_theory_unified.md"
       sha256: "60e5b2b924adb0ca7875362989dcddef5bd167151dc380812115cb0461dafcf3"
-  reference_substrate_source: "docs/DRPO_implementation_spec.md:8-10"
-  unresolved_abort_rule_source: "docs/DRPO_implementation_spec.md:13"
-  evaluation_requirement_source: "docs/DRPO_implementation_spec.md:15"
+      clean_at_audit_start: true
+  reference_definition_source: "docs/DRPO_implementation_spec.md:8-15"
+  unresolved_abort_rule_source: "docs/DRPO_implementation_spec.md:19"
+  evaluation_requirement_source: "docs/DRPO_implementation_spec.md:21"
 
 repository:
-  requested_path: "./original_td3"
-  absolute_path: "/home/jiseok/Downloads/2nd_DRPO/original_td3"
-  type: "user-maintained Gymnasium TD3 port"
+  absolute_parent_git_root: "/home/jiseok/Downloads/2nd_DRPO"
+  parent_branch: "main"
+  parent_detached_head: false
+  parent_repository_source_commit: "7475b00c86e40dbc52c230b8bc8c8a9bb9a33255"
+  source_commit_parent: "beb37ff9623030510c2c4b13f4e95af89b50c3b6"
+  source_commit_subject: "Freeze TD3-only Gymnasium reference"
+  source_commit_timestamp: "2026-07-26T04:15:38+09:00"
+  reference_subtree_path: "original_td3"
+  absolute_reference_subtree_path: "/home/jiseok/Downloads/2nd_DRPO/original_td3"
+  type: "user-maintained TD3-only Gymnasium port"
   provenance: "derived from sfujim/TD3"
-  pinning_method: "local Git commit"
-  pinned_commit: "beb37ff9623030510c2c4b13f4e95af89b50c3b6"
-  pin_definition: "user-maintained Gymnasium TD3 port, pinned to local commit beb37ff9623030510c2c4b13f4e95af89b50c3b6"
-  local_head_full_commit: "beb37ff9623030510c2c4b13f4e95af89b50c3b6"
-  branch: "main"
-  detached_head: false
-  commit_subject: "First"
-  commit_timestamp: "2026-07-26T03:46:27+09:00"
-  required_files_at_commit:
-    - path: "original_td3/main.py"
-      tracked: true
-      commit_blob_sha1: "b28c2030fcac6852342581f41d6b3cb02c499b7d"
-      content_sha256: "0cfea767cecc15944e463b9ddf259d939019746edf8073c5b0374ea1e0476211"
+  pinning_method: "parent_repository_commit_and_subtree"
+  pinned_commit: "7475b00c86e40dbc52c230b8bc8c8a9bb9a33255"
+  pin_definition: >-
+    Parent repository commit 7475b00c86e40dbc52c230b8bc8c8a9bb9a33255 plus subtree
+    original_td3.
+  upstream_comparison_required: false
+  upstream_comparison_performed: false
+  nested_git_repository_required: false
+  tracked_files:
     - path: "original_td3/TD3.py"
-      tracked: true
-      commit_blob_sha1: "0b953d34412d86b398329afff5d4bb47f18ec5fb"
+      git_blob_sha1: "0b953d34412d86b398329afff5d4bb47f18ec5fb"
       content_sha256: "70bec1b3b9e7c623e732c1f81d95fb30618a550919bfcbaeea31c82d54754df0"
+    - path: "original_td3/main.py"
+      git_blob_sha1: "886505109ca2356a30ddda88d0a086e65041de02"
+      content_sha256: "75ab23d4449549bcdd9350190db4eb2d5c73492f759f64330884c534ce8edbd3"
     - path: "original_td3/utils.py"
-      tracked: true
-      commit_blob_sha1: "bf0f3198ad2b6d4e6dd82e7203f142aa86af700c"
+      git_blob_sha1: "bf0f3198ad2b6d4e6dd82e7203f142aa86af700c"
       content_sha256: "202d694690980c259e91a4e49259c131e95bed215b2bcf1ba108900d4edc1db0"
-  repository_boundary:
-    expected_git_root: "/home/jiseok/Downloads/2nd_DRPO/original_td3"
-    resolved_git_root: "/home/jiseok/Downloads/2nd_DRPO"
-    resolved_git_dir: "/home/jiseok/Downloads/2nd_DRPO/.git"
-    show_prefix: "original_td3/"
-    original_td3_has_own_git_metadata: false
-    status: "FAIL"
-  remotes_required: false
-  remotes: []
-  fetch_or_upstream_comparison_performed: false
-  working_tree:
-    staged_changes_under_original_td3: []
-    unstaged_changes_under_original_td3: []
-    untracked_under_original_td3:
-      - "original_td3/__pycache__/"
-    untracked_parent_repository:
-      - "git_token.txt"
-    tracked_source_files_match_commit: true
-    source_changes_clean: true
-    repository_clean: false
-    note: >-
-      __pycache__ was created by this audit's Python import check. It was not deleted because the
-      user prohibited cleaning or modifying the reference repository during Phase A.
-  repository_audit_status: "BLOCKED"
+  cleanliness_scope:
+    - "original_td3/**"
+    - "docs/DRPO_implementation_spec.md"
+    - "docs/DRPO_pilot_protocol.md"
+    - "docs/DRPO_theory_unified.md"
+  cleanliness_at_audit_start:
+    staged_changes: []
+    unstaged_changes: []
+    untracked_files: []
+    scoped_staged_diff_exit_code: 0
+    scoped_unstaged_diff_exit_code: 0
+    clean: true
+  manifest_write_excluded_from_source_cleanliness: true
+  repository_audit_status: "PASS"
 
 environment:
   conda_environment_name: "jiseok"
   conda_prefix: "/home/jiseok/miniconda3/envs/jiseok"
   environment_api: "Gymnasium"
   legacy_gym_required: false
+  DDPG_required: false
+  OurDDPG_required: false
   environment_modified: false
   packages_installed_removed_or_upgraded: false
   inspection_method: "conda run -n jiseok"
@@ -113,10 +112,10 @@ runtime:
   platform: "Linux-6.17.0-35-generic-x86_64-with-glibc2.39"
 
 dependencies:
-  authoritative_import_source:
-    - "git show beb37ff9623030510c2c4b13f4e95af89b50c3b6:original_td3/main.py"
-    - "git show beb37ff9623030510c2c4b13f4e95af89b50c3b6:original_td3/TD3.py"
-    - "git show beb37ff9623030510c2c4b13f4e95af89b50c3b6:original_td3/utils.py"
+  authoritative_import_sources:
+    - "original_td3/main.py:1-9 at source commit"
+    - "original_td3/TD3.py:1-5 at source commit"
+    - "original_td3/utils.py:1-2 at source commit"
   numpy: {required: true, import_status: "ok", version: "2.4.6"}
   torch: {required: true, import_status: "ok", version: "2.12.1+cu130"}
   gymnasium: {required: true, import_status: "ok", version: "1.3.0"}
@@ -125,33 +124,19 @@ dependencies:
     import_status: "ok"
     python_package_version: "3.10.0"
     underlying_version: "3.10.0"
+    version_api: "mujoco.__version__; importlib.metadata.version('mujoco')"
   cvxpy: {required: true, import_status: "ok", version: "1.9.2"}
   clarabel: {required: true, import_status: "ok", version: "0.11.1"}
-  gym:
-    required: false
-    audited: false
-    note: "Legacy Gym is explicitly not required by the user-maintained Gymnasium port"
   standard_library_imports: ["copy", "argparse", "os", "sys"]
-  local_imports:
-    TD3: {required: true, import_status: "ok"}
-    utils: {required: true, import_status: "ok"}
-    OurDDPG:
-      intended_requirement: false
-      pinned_import_statement: "unconditional import at original_td3/main.py:10"
-      import_status: "failed"
-      error: "ModuleNotFoundError: No module named 'OurDDPG'"
-    DDPG:
-      intended_requirement: false
-      pinned_import_statement: "unconditional import at original_td3/main.py:11"
-      import_status: "not_reached_after_OurDDPG_failure"
-  entrypoint_import_check:
-    command: "conda run -n jiseok python -c \"import sys; sys.path.insert(0,'original_td3'); import main\""
-    status: "failed"
-    error: "ModuleNotFoundError: No module named 'OurDDPG'"
-    blocker_rationale: >-
-      Removed DDPG implementations are not treated as algorithm dependencies. The blocker is the
-      pinned entrypoint's remaining unconditional imports, which prevent the TD3 entrypoint itself
-      from importing.
+  local_modules:
+    main: {import_status: "ok"}
+    TD3: {import_status: "ok"}
+    utils: {import_status: "ok"}
+  excluded_dependencies:
+    gym: "not required; source uses Gymnasium"
+    DDPG: "deliberately excluded"
+    OurDDPG: "deliberately excluded"
+  dependency_audit_status: "PASS"
 
 environments:
   api: "Gymnasium 1.3.0"
@@ -159,18 +144,18 @@ environments:
   selected:
     walker2d: "Walker2d-v5"
     ant: "Ant-v5"
-  candidates_reopened: false
+  v4_considered: false
   walker2d:
     id: "Walker2d-v5"
     registered: true
     provider: "gymnasium.envs.mujoco.walker2d_v5:Walker2dEnv"
+    max_episode_steps: 1000
     construction: "ok"
     reset: "ok (seed=123)"
     reset_observation_all_finite: true
     observation_space: "Box(-inf, inf, (17,), float64)"
     observation_shape: [17]
     observation_dtype: "float64"
-    declared_observation_bounds_all_finite: false
     action_space: "Box(-1.0, 1.0, (6,), float32)"
     action_shape: [6]
     action_dtype: "float32"
@@ -181,13 +166,13 @@ environments:
     id: "Ant-v5"
     registered: true
     provider: "gymnasium.envs.mujoco.ant_v5:AntEnv"
+    max_episode_steps: 1000
     construction: "ok"
     reset: "ok (seed=123)"
     reset_observation_all_finite: true
     observation_space: "Box(-inf, inf, (105,), float64)"
     observation_shape: [105]
     observation_dtype: "float64"
-    declared_observation_bounds_all_finite: false
     action_space: "Box(-1.0, 1.0, (8,), float32)"
     action_shape: [8]
     action_dtype: "float32"
@@ -195,45 +180,52 @@ environments:
     action_upper_bounds: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
     action_bounds_all_finite: true
   note: >-
-    Both spaces are finite-dimensional; reset observations and all action bounds are finite.
-    Gymnasium conventionally declares the MuJoCo observation Boxes with infinite bounds.
+    Both reset observations are finite and action bounds are finite. Gymnasium declares standard
+    unbounded observation Boxes for these MuJoCo tasks.
+  environment_audit_status: "PASS"
 
 official_td3:
-  authority: "local commit beb37ff9623030510c2c4b13f4e95af89b50c3b6"
-  source_access: "git show <commit>:original_td3/<path>"
+  authority:
+    source_commit: "7475b00c86e40dbc52c230b8bc8c8a9bb9a33255"
+    subtree: "original_td3"
+    access_method: "git show <source_commit>:original_td3/<path>"
+  policy_support:
+    value: "TD3 only; argparse choices=['TD3']"
+    classification: "command-line constraint"
+    source: "original_td3/main.py:48-52"
   behaviors:
     warmup_duration:
       value: 25000
       classification: "command-line default"
-      source: "original_td3/main.py:56 (--start_timesteps default=25e3)"
-    learning_start_condition:
-      value: "t >= start_timesteps; first update occurs after transition at zero-based t=25000"
+      source: "original_td3/main.py:54 (--start_timesteps default=25e3)"
+    exact_learning_start_condition:
+      value: "t >= start_timesteps; first update follows insertion of transition at zero-based t=25000"
       classification: "runtime-derived behavior"
-      source: "original_td3/main.py:137-163"
+      source: "original_td3/main.py:129-155"
     environment_step_to_gradient_update_relationship:
-      value: "one policy.train call per environment step satisfying t >= start_timesteps"
+      value: "one TD3.train call per environment step satisfying t >= start_timesteps"
       classification: "runtime-derived behavior"
-      source: "original_td3/main.py:137-163"
-    updates_per_training_step:
+      source: "original_td3/main.py:129-155"
+    gradient_updates_per_training_step:
       value: 1
       classification: "literal control flow"
       source: "original_td3/TD3.py:104-152 (TD3.train)"
     actor_update_frequency:
       value: 2
-      classification: "command-line default supplied to TD3; runtime modulo condition"
-      source: "original_td3/main.py:65,100-114; original_td3/TD3.py:137"
+      classification: "command-line default supplied to TD3 and runtime modulo condition"
+      source: "original_td3/main.py:63,98-110; original_td3/TD3.py:137"
     critic_target_update_frequency:
-      value: "every second gradient update, after the actor optimizer step"
+      value: "every second gradient update, after actor optimizer step"
       classification: "runtime-derived behavior"
-      source: "original_td3/TD3.py:136-152"
+      source: "original_td3/TD3.py:136-150"
     actor_target_update_frequency:
-      value: "every second gradient update, after the critic-target update"
+      value: "every second gradient update, after critic-target update"
       classification: "runtime-derived behavior"
       source: "original_td3/TD3.py:136-152"
     tau:
       value: 0.005
       classification: "command-line default supplied externally to TD3"
-      source: "original_td3/main.py:62,100-106; original_td3/TD3.py:74-75"
+      source: "original_td3/main.py:60,98-104; original_td3/TD3.py:74-75"
     target_update_equation:
       value: "target <- tau * online + (1 - tau) * target"
       classification: "literal equation"
@@ -251,25 +243,25 @@ official_td3:
       source: "original_td3/TD3.py:104-152"
     target_policy_smoothing_noise:
       value: "torch.randn_like(action) * (0.2 * max_action)"
-      classification: "command-line default, runtime scaling and sampling"
-      source: "original_td3/main.py:63,110-113; original_td3/TD3.py:112-118"
+      classification: "command-line default plus runtime scaling and sampling"
+      source: "original_td3/main.py:61,106-110; original_td3/TD3.py:112-118"
     target_noise_clipping:
-      value: "noise clipped to +/-0.5*max_action; smoothed action clipped to +/-max_action"
-      classification: "command-line default, runtime scaling and clipping"
-      source: "original_td3/main.py:64,110-113; original_td3/TD3.py:112-118"
+      value: "noise clipped to +/-0.5*max_action; target action clipped to +/-max_action"
+      classification: "command-line default plus runtime scaling and clipping"
+      source: "original_td3/main.py:62,106-110; original_td3/TD3.py:112-118"
     training_batch_size:
       value: 256
       classification: "command-line default and TD3.train method default"
-      source: "original_td3/main.py:60,162-163; original_td3/TD3.py:104"
+      source: "original_td3/main.py:58,153-155; original_td3/TD3.py:104"
     replay_buffer_capacity:
       value: 1000000
       classification: "literal constructor default"
-      source: "original_td3/utils.py:5-17; original_td3/main.py:124"
+      source: "original_td3/utils.py:5-17; original_td3/main.py:116"
     discount_factor:
       value: 0.99
       classification: "command-line default supplied externally to TD3"
-      source: "original_td3/main.py:61,100-106; original_td3/TD3.py:74"
-    optimizers:
+      source: "original_td3/main.py:59,98-104; original_td3/TD3.py:74"
+    optimizer_types:
       value: {actor: "torch.optim.Adam", critic: "torch.optim.Adam"}
       classification: "literal"
       source: "original_td3/TD3.py:81-87"
@@ -284,54 +276,55 @@ official_td3:
       classification: "literal module definition"
       source: "original_td3/TD3.py:14-28 (Actor)"
     critic_architecture:
-      value: "two independent concatenated-(state,action) MLPs, each state_dim+action_dim -> 256 -> 256 -> 1"
+      value: "twin independent (state,action)-concatenated MLPs, each state_dim+action_dim -> 256 -> 256 -> 1"
       hidden_dimensions: [256, 256]
       activations: ["ReLU", "ReLU", "linear output"]
       classification: "literal module definition"
       source: "original_td3/TD3.py:31-65 (Critic)"
     action_scaling_and_clipping:
-      value: "actor output tanh * max_action; exploration and target actions clipped to [-max_action,max_action]"
-      classification: "literal/runtime behavior"
-      source: "original_td3/TD3.py:25-28,116-118; original_td3/main.py:145-148"
+      value: "actor tanh output multiplied by max_action; exploration and target actions clip to [-max_action,max_action]"
+      classification: "literal and runtime behavior"
+      source: "original_td3/TD3.py:25-28,116-118; original_td3/main.py:133-140"
     exploration_behavior:
-      value: "action_space.sample() during warmup; afterward deterministic actor plus Gaussian noise std=0.1*max_action, then clipping"
+      value: "action_space.sample() during warmup; then deterministic actor plus Gaussian noise std=0.1*max_action, clipped"
       classification: "command-line default and runtime branch"
-      source: "original_td3/main.py:59,141-148"
+      source: "original_td3/main.py:57,133-140"
     training_environment_seeding:
-      value: "action_space.seed(seed); initial env.reset(seed=seed); torch.manual_seed(seed); numpy.random.seed(seed)"
+      value: "action_space.seed(seed), torch.manual_seed(seed), numpy.random.seed(seed), initial env.reset(seed=seed)"
       classification: "runtime behavior"
-      source: "original_td3/main.py:89-94,131"
+      source: "original_td3/main.py:87-92,123"
     reset_seeding:
-      value: "initial training reset uses seed; subsequent episode resets call reset() without reseeding"
+      value: "initial training reset is seeded; subsequent episode resets use reset() without reseeding"
       classification: "runtime behavior"
-      source: "original_td3/main.py:131,165-170"
+      source: "original_td3/main.py:123,157-165"
     evaluation_environment_seeding:
-      value: "new evaluation environment each evaluation; first episode reset(seed=seed+100), subsequent episodes reset()"
+      value: "new evaluation environment per call; first episode reset(seed=seed+100), subsequent episodes reset()"
       classification: "runtime behavior"
-      source: "original_td3/main.py:14-24"
+      source: "original_td3/main.py:12-22"
     evaluation_cadence:
       value: "at step 0 before training and every 5000 environment steps"
       classification: "command-line default and runtime behavior"
-      source: "original_td3/main.py:57,126-129,175-179"
+      source: "original_td3/main.py:55,118-121,167-171"
     evaluation_episode_count:
       value: 10
       classification: "function argument default"
-      source: "original_td3/main.py:16,20,32"
+      source: "original_td3/main.py:14,18,30"
     evaluation_action_mode:
       value: "deterministic policy.select_action"
       classification: "runtime behavior"
-      source: "original_td3/main.py:26-29; original_td3/TD3.py:99-101"
-    evaluation_noise_behavior:
-      value: "no exploration noise"
-      classification: "absent behavior confirmed by evaluation loop"
-      source: "original_td3/main.py:14-37"
+      source: "original_td3/main.py:23-27; original_td3/TD3.py:99-101"
+    evaluation_exploration_noise:
+      value: "none"
+      classification: "absent behavior confirmed from complete evaluation loop"
+      source: "original_td3/main.py:12-35"
     checkpoint_save_load_behavior:
       value: >-
         Optional save after periodic evaluations; saves critic, critic optimizer, actor, and actor
         optimizer. Load restores those four and reconstructs both targets as deep copies of loaded
-        online networks. Replay buffer, RNG states, counters, and evaluation history are not saved.
-      classification: "runtime behavior and absent behavior"
-      source: "original_td3/main.py:66-67,120-122,175-180; original_td3/TD3.py:155-170"
+        online networks. Replay buffer, RNG state, total_it, and evaluation history are not saved.
+      classification: "runtime behavior plus confirmed absences"
+      source: "original_td3/main.py:64-65,112-114,167-172; original_td3/TD3.py:155-170"
+  behavioral_audit_status: "PASS"
 
 evaluation:
   cadence_steps: 5000
@@ -339,9 +332,9 @@ evaluation:
   episodes: 10
   actions: "deterministic actor actions"
   exploration_noise: "none"
-  environment: "new Gymnasium environment per evaluation call"
-  seeding: "first episode seed+100; later episodes continue environment RNG via unseeded reset()"
-  source: "original_td3/main.py:14-37,57,126-129,175-180 at commit beb37ff9623030510c2c4b13f4e95af89b50c3b6"
+  environment_instance: "new Gymnasium environment for every evaluation call"
+  seeding: "first episode seed+100; subsequent episodes continue the evaluation environment RNG through unseeded reset()"
+  source: "original_td3/main.py:12-35,55,118-121,167-172 at source commit 7475b00c86e40dbc52c230b8bc8c8a9bb9a33255"
   status: "RESOLVED"
 
 solver:
@@ -360,7 +353,7 @@ solver:
     objective_value: 9.172584614527494e-21
     solution_x: 2.0000000000957736
     solver_reported_name: "CLARABEL"
-    solve_time_seconds: 2.9113e-05
+    solve_time_seconds: 2.9348e-05
   status: "PASS"
 
 hardware:
@@ -375,79 +368,61 @@ hardware:
   gpu_model: null
   driver_version: null
   driver_reported_cuda_version: null
-  nvcc_available: false
-  status: "BLOCKED"
+  gpu_execution_ready: false
+  gpu_preflight_required_before: "Tier 2B"
+  prohibited_until_gpu_preflight_passes:
+    - "Tier 2B"
+    - "GPU training"
+    - "any GPU-required experimental phase"
+  phase_a_classification: "DEFERRED_HARD_BLOCKER_NOT_PHASE_A_BLOCKER"
 
 provenance:
   exact_commands:
     - "pwd"
     - "find .. -name AGENTS.md -print"
+    - "git rev-parse --show-toplevel"
+    - "git rev-parse HEAD"
+    - "git symbolic-ref -q --short HEAD"
+    - "git status --porcelain=v2 --branch"
+    - "git status --porcelain=v2 -- original_td3 docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md docs/DRPO_theory_unified.md"
+    - "git diff --quiet HEAD -- original_td3 docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md docs/DRPO_theory_unified.md"
+    - "git diff --cached --quiet HEAD -- original_td3 docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md docs/DRPO_theory_unified.md"
+    - "git ls-tree -r --name-only HEAD original_td3"
+    - "git ls-tree -r HEAD original_td3"
+    - "git show -s --format='%H%n%P%n%an%n%aI%n%cn%n%cI%n%s' HEAD"
     - "sha256sum docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md docs/DRPO_theory_unified.md"
-    - "rg -n 'Reference substrate|user-maintained|Gymnasium|pinned|environment manifest|Evaluation protocol|Unresolved-field' docs/DRPO_implementation_spec.md"
-    - "git -C original_td3 rev-parse --show-toplevel"
-    - "git -C original_td3 rev-parse HEAD"
-    - "git -C original_td3 symbolic-ref -q --short HEAD"
-    - "git -C original_td3 rev-parse --git-dir --git-common-dir --show-prefix --is-inside-work-tree"
-    - "git -C original_td3 status --porcelain=v2 --branch"
-    - "git -C original_td3 status --porcelain=v2 -- ."
-    - "git -C original_td3 diff --cached --name-status -- ."
-    - "git -C original_td3 diff --name-status -- ."
-    - "git -C original_td3 ls-files --stage"
-    - "git -C original_td3 ls-files --error-unmatch main.py TD3.py utils.py"
-    - "git -C original_td3 ls-tree -r --name-only HEAD"
-    - "git -C original_td3 show --stat --oneline --decorate --no-renames HEAD"
-    - "git -C original_td3 show -s --format='%H%n%P%n%an%n%aI%n%cn%n%cI%n%s' HEAD"
-    - "git -C original_td3 show HEAD:original_td3/main.py | nl -ba"
-    - "git -C original_td3 show HEAD:original_td3/TD3.py | nl -ba"
-    - "git -C original_td3 show HEAD:original_td3/utils.py | nl -ba"
-    - "git -C original_td3 show HEAD:original_td3/main.py | sha256sum"
-    - "git -C original_td3 show HEAD:original_td3/TD3.py | sha256sum"
-    - "git -C original_td3 show HEAD:original_td3/utils.py | sha256sum"
-    - "conda run -n jiseok python -c '<runtime imports, importlib.metadata versions, PyTorch CUDA APIs>'"
-    - "conda run -n jiseok python -c '<CVXPY installed_solvers and CLARABEL deterministic smoke solve>'"
-    - "conda run -n jiseok python -c '<fixed Walker2d-v5 and Ant-v5 registry, construction, spaces, reset checks>'"
-    - "conda run -n jiseok python -c \"import sys; sys.path.insert(0,'original_td3'); import TD3, utils\""
-    - "conda run -n jiseok python -c \"import sys; sys.path.insert(0,'original_td3'); import main\""
+    - "rg -n '<reference, static-field, evaluation, GPU, batch, solver keywords>' docs/DRPO_implementation_spec.md"
+    - "git show 7475b00c86e40dbc52c230b8bc8c8a9bb9a33255:original_td3/main.py | nl -ba"
+    - "git show 7475b00c86e40dbc52c230b8bc8c8a9bb9a33255:original_td3/TD3.py | nl -ba"
+    - "git show 7475b00c86e40dbc52c230b8bc8c8a9bb9a33255:original_td3/utils.py | nl -ba"
+    - "git show <source_commit>:original_td3/<file> | sha256sum"
+    - "PYTHONDONTWRITEBYTECODE=1 conda run -n jiseok python -c '<runtime imports, versions, and PyTorch CUDA APIs>'"
+    - "PYTHONDONTWRITEBYTECODE=1 conda run -n jiseok python -c '<CVXPY installed_solvers and CLARABEL smoke solve>'"
+    - "PYTHONDONTWRITEBYTECODE=1 conda run -n jiseok python -c '<import main, TD3, and utils>'"
+    - "PYTHONDONTWRITEBYTECODE=1 conda run -n jiseok python -c '<Walker2d-v5 and Ant-v5 registry, construction, reset, and space checks>'"
     - "nvidia-smi --query-gpu=name,driver_version --format=csv,noheader"
     - "nvidia-smi"
     - "command -v nvcc && nvcc --version"
-    - "uname -a"
     - "date --iso-8601=seconds"
   source_locations:
-    reference_definition: "docs/DRPO_implementation_spec.md:8-10"
-    static_fields_and_evaluation: "docs/DRPO_implementation_spec.md:13-15"
-    training_batch_manifest_rule: "docs/DRPO_implementation_spec.md:523"
-    solver_contract: "docs/DRPO_implementation_spec.md:569-812"
-    pre_stage_gates: "docs/DRPO_implementation_spec.md:907-979; docs/DRPO_pilot_protocol.md:35-39"
-    td3_entrypoint: "original_td3/main.py:1-180 at pinned commit"
-    td3_algorithm: "original_td3/TD3.py:14-170 at pinned commit"
-    replay_buffer: "original_td3/utils.py:5-40 at pinned commit"
+    reference_definition: "docs/DRPO_implementation_spec.md:8-15"
+    static_fields_and_evaluation: "docs/DRPO_implementation_spec.md:19-21"
+    training_batch_manifest_rule: "docs/DRPO_implementation_spec.md:529"
+    solver_contract: "docs/DRPO_implementation_spec.md:575-818"
+    tier2_gpu_gate: "docs/DRPO_implementation_spec.md:946-981"
+    td3_entrypoint: "original_td3/main.py:1-172 at source commit"
+    td3_algorithm: "original_td3/TD3.py:14-170 at source commit"
+    replay_buffer: "original_td3/utils.py:5-40 at source commit"
 
-unresolved_fields:
-  - "Valid standalone Git repository rooted at /home/jiseok/Downloads/2nd_DRPO/original_td3"
-  - "Clean repository state for the requested original_td3 repository"
-  - "Runnable/importable pinned TD3 main entrypoint after deliberate DDPG implementation removal"
-  - "GPU model accessible from the Phase-A execution context"
-  - "NVIDIA driver version accessible from the Phase-A execution context"
-  - "Driver-reported CUDA version accessible from the Phase-A execution context"
+unresolved_fields: []
+blocking_issues: []
+deferred_blocking_issues:
+  - id: "GPU_PREFLIGHT_REQUIRED"
+    deferred_blocking_issue: "GPU_PREFLIGHT_REQUIRED"
+    gpu_preflight_required_before: "Tier 2B"
+    detail: >-
+      GPU expected but inaccessible from the current audit execution context. Static Phase A may
+      pass, but Tier 2B, GPU training, and every GPU-required experimental phase are prohibited
+      until a separate GPU preflight detects the GPU and validates PyTorch and driver access.
 
-blocking_issues:
-  - id: "B001_GIT_ROOT_MISMATCH"
-    detail: >-
-      git -C original_td3 resolves --show-toplevel to /home/jiseok/Downloads/2nd_DRPO and --git-dir
-      to ../.git; original_td3 is a tracked subdirectory, not the asserted standalone local repository.
-  - id: "B002_REFERENCE_TREE_NOT_CLEAN"
-    detail: >-
-      original_td3/__pycache__/ is untracked. It was generated by the audit import check and left
-      untouched in compliance with the prohibition on cleaning or modifying the repository.
-  - id: "B003_PINNED_ENTRYPOINT_IMPORT_FAILURE"
-    detail: >-
-      Pinned original_td3/main.py lines 10-11 still unconditionally import removed OurDDPG and DDPG
-      modules; importing main fails at OurDDPG. The removed algorithms are not treated as required,
-      but the stale imports make the pinned TD3 entrypoint unusable.
-  - id: "B004_GPU_INACCESSIBLE"
-    detail: >-
-      GPU expected but inaccessible from the current audit execution context: torch.cuda.is_available()
-      is false, device_count is 0, and nvidia-smi cannot communicate with the NVIDIA driver.
-
-audit_status: "BLOCKED"
+audit_status: "PASS"
