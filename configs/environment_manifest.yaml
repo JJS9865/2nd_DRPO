@@ -1,0 +1,444 @@
+audit:
+  phase: "Phase A - static baseline audit only"
+  generated_at: "2026-07-26T03:25:44+09:00"
+  timezone: "Asia/Seoul"
+  working_directory: "/home/jiseok/Downloads/2nd_DRPO"
+  scope: "Read-only repository, specification, runtime, environment-registry, and solver audit; no training performed"
+  authorization_after_generation: false
+  summary: >-
+    BLOCKED. The supplied original_td3 directory is a three-file source snapshot, not a Git
+    repository. It has no configured remotes, local HEAD, branch/index/worktree state, or fetched
+    objects, so the required intended pinned commit cannot be selected or inspected. The jiseok
+    environment also lacks gym, cvxpy, and clarabel. Multiple constructible Gymnasium environment
+    versions remain plausible and cannot be selected without the pinned official source.
+
+specification:
+  precedence_after_explicit_user_approval:
+    - "/home/jiseok/Downloads/2nd_DRPO/configs/environment_manifest.yaml"
+    - "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_implementation_spec.md"
+    - "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_pilot_protocol.md"
+    - "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_theory_unified.md"
+  documents:
+    implementation_spec:
+      path: "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_implementation_spec.md"
+      sha256: "346582c207c6fc23abbfe73f84dca0bb8dee407ef1dabc015a548c2c4cdd24b0"
+    pilot_protocol:
+      path: "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_pilot_protocol.md"
+      sha256: "9e6d652a2b250c64339b58e51313cace2cca0408edfb522d8139800e64423698"
+    theory:
+      path: "/home/jiseok/Downloads/2nd_DRPO/docs/DRPO_theory_unified.md"
+      sha256: "60e5b2b924adb0ca7875362989dcddef5bd167151dc380812115cb0461dafcf3"
+  unresolved_field_abort_rule_source: "docs/DRPO_implementation_spec.md:14-16"
+  stage0_gate_source: "docs/DRPO_implementation_spec.md:907-979 and docs/DRPO_pilot_protocol.md:35-39"
+
+repository:
+  requested_path: "./original_td3"
+  absolute_path: "/home/jiseok/Downloads/2nd_DRPO/original_td3"
+  path_exists: true
+  path_type: "directory"
+  git_repository: false
+  git_failure: "fatal: not a git repository (or any of the parent directories): .git"
+  configured_remotes: []
+  official_remote_name: null
+  official_remote_url: null
+  official_remote_corresponds_to_github_com_sfujim_TD3: null
+  local_head_full_commit: null
+  head_state: null
+  current_branch: null
+  staged_modifications: null
+  unstaged_modifications: null
+  untracked_files: null
+  repository_clean: null
+  repository_cleanliness_status: "UNRESOLVED_NOT_A_GIT_REPOSITORY"
+  fetch:
+    attempted: true
+    command: "git -C original_td3 fetch --all --prune"
+    succeeded: false
+    changed_worktree: false
+    result: "fatal: not a git repository (or any of the parent directories): .git"
+  remote_probe:
+    command: "git ls-remote --symref https://github.com/sfujim/TD3.git HEAD refs/heads/*"
+    succeeded: true
+    url_probed: "https://github.com/sfujim/TD3.git"
+    advertised_default_branch: "master"
+    advertised_default_branch_head: "34770ccdcb51df6f6c7d85c1ba7e40d71b940d16"
+    caveat: >-
+      This is a network-advertised remote hash, not a fetched commit in the supplied checkout.
+      It is evidence only and is not selected as the intended pinned reference.
+  remote_default_branch: "master"
+  intended_pinned_td3_commit: null
+  intended_pin_resolution: "UNRESOLVED"
+  intended_pin_definition: "latest fetched commit at the official remote default branch HEAD"
+  local_snapshot:
+    authority: "NON_AUTHORITATIVE_EVIDENCE_ONLY"
+    files:
+      - path: "/home/jiseok/Downloads/2nd_DRPO/original_td3/main.py"
+        sha256: "0cfea767cecc15944e463b9ddf259d939019746edf8073c5b0374ea1e0476211"
+      - path: "/home/jiseok/Downloads/2nd_DRPO/original_td3/TD3.py"
+        sha256: "70bec1b3b9e7c623e732c1f81d95fb30618a550919bfcbaeea31c82d54754df0"
+      - path: "/home/jiseok/Downloads/2nd_DRPO/original_td3/utils.py"
+        sha256: "202d694690980c259e91a4e49259c131e95bed215b2bcf1ba108900d4edc1db0"
+    missing_locally_imported_modules:
+      - "OurDDPG.py"
+      - "DDPG.py"
+
+environment:
+  conda_environment_name: "jiseok"
+  conda_prefix: "/home/jiseok/miniconda3/envs/jiseok"
+  inspection_policy: "All Python runtime/package/environment checks executed with conda run -n jiseok"
+  environment_modified: false
+  packages_installed_removed_or_upgraded: false
+
+runtime:
+  python:
+    version: "3.11.15"
+    full_version: "3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]"
+    executable: "/home/jiseok/miniconda3/envs/jiseok/bin/python"
+    api: "sys.version; sys.executable"
+  pytorch:
+    import_status: "ok"
+    module_version: "2.12.1+cu130"
+    distribution_version: "2.12.1"
+    cuda_build_version: "13.0"
+    api: "torch.__version__; importlib.metadata.version('torch'); torch.version.cuda"
+  numpy:
+    import_status: "ok"
+    version: "2.4.6"
+    api: "numpy.__version__; importlib.metadata.version('numpy')"
+  platform:
+    python_platform: "Linux-6.17.0-35-generic-x86_64-with-glibc2.39"
+    uname: "Linux CoCEL-Jiseok 6.17.0-35-generic #35~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue May 26 19:30:42 UTC 2 x86_64 x86_64 x86_64 GNU/Linux"
+
+dependencies:
+  gym:
+    import_status: "failed"
+    version: null
+    error: "ModuleNotFoundError: No module named 'gym'"
+    api: "importlib.import_module('gym'); importlib.metadata.version('gym')"
+  gymnasium:
+    import_status: "ok"
+    version: "1.3.0"
+    api: "gymnasium.__version__; importlib.metadata.version('gymnasium')"
+  mujoco:
+    import_status: "ok"
+    python_package_version: "3.10.0"
+    underlying_version: "3.10.0"
+    api: "mujoco.__version__; importlib.metadata.version('mujoco')"
+  mujoco_py:
+    import_status: "failed"
+    version: null
+    error: "ModuleNotFoundError: No module named 'mujoco_py'"
+    api: "importlib.import_module('mujoco_py'); importlib.metadata.version('mujoco_py')"
+  cvxpy:
+    import_status: "failed"
+    version: null
+    error: "ModuleNotFoundError: No module named 'cvxpy'"
+    api: "importlib.import_module('cvxpy'); importlib.metadata.version('cvxpy')"
+  clarabel:
+    import_status: "failed"
+    version: null
+    error: "ModuleNotFoundError: No module named 'clarabel'"
+    api: "importlib.import_module('clarabel'); importlib.metadata.version('clarabel')"
+  intended_pinned_source_imports:
+    status: "UNRESOLVED_PINNED_SOURCE_UNAVAILABLE"
+    required_packages: null
+  local_snapshot_imports_non_authoritative:
+    main_py:
+      third_party: ["numpy", "torch", "gymnasium"]
+      standard_library: ["argparse", "os", "sys"]
+      local: ["utils", "TD3", "OurDDPG", "DDPG"]
+      provenance: "original_td3/main.py:1-11"
+    TD3_py:
+      third_party: ["numpy", "torch"]
+      standard_library: ["copy"]
+      provenance: "original_td3/TD3.py:1-5"
+    utils_py:
+      third_party: ["numpy", "torch"]
+      provenance: "original_td3/utils.py:1-2"
+
+environments:
+  required_api_from_intended_pinned_source: null
+  required_api_resolution: "UNRESOLVED_PINNED_SOURCE_UNAVAILABLE"
+  registry_inspected: "gymnasium 1.3.0 registry (evidence only)"
+  selected:
+    walker2d: null
+    ant: null
+  selection_justification: >-
+    No IDs selected. The intended pinned source/API cannot be inspected, and both v4 and v5
+    construct and reset successfully for each task. Selecting either would invent a design choice.
+  candidates:
+    - id: "Walker2d-v2"
+      provider: "Gymnasium registry compatibility placeholder; moved to gymnasium-robotics"
+      entry_point: "_raise_mujoco_py_error"
+      observation_shape: null
+      action_shape: null
+      action_low: null
+      action_high: null
+      construction: "failed"
+      reset: "not_attempted"
+      error: "ImportError: MuJoCo v2/v3 environments moved to gymnasium-robotics"
+    - id: "Walker2d-v3"
+      provider: "Gymnasium registry compatibility placeholder; moved to gymnasium-robotics"
+      entry_point: "_raise_mujoco_py_error"
+      observation_shape: null
+      action_shape: null
+      action_low: null
+      action_high: null
+      construction: "failed"
+      reset: "not_attempted"
+      error: "ImportError: MuJoCo v2/v3 environments moved to gymnasium-robotics"
+    - id: "Walker2d-v4"
+      provider: "gymnasium.envs.mujoco.walker2d_v4:Walker2dEnv"
+      observation_shape: [17]
+      action_shape: [6]
+      action_low: [-1.0, -1.0, -1.0, -1.0, -1.0, -1.0]
+      action_high: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+      construction: "ok"
+      reset: "ok (seed=123)"
+    - id: "Walker2d-v5"
+      provider: "gymnasium.envs.mujoco.walker2d_v5:Walker2dEnv"
+      observation_shape: [17]
+      action_shape: [6]
+      action_low: [-1.0, -1.0, -1.0, -1.0, -1.0, -1.0]
+      action_high: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+      construction: "ok"
+      reset: "ok (seed=123)"
+    - id: "Ant-v2"
+      provider: "Gymnasium registry compatibility placeholder; moved to gymnasium-robotics"
+      entry_point: "_raise_mujoco_py_error"
+      observation_shape: null
+      action_shape: null
+      action_low: null
+      action_high: null
+      construction: "failed"
+      reset: "not_attempted"
+      error: "ImportError: MuJoCo v2/v3 environments moved to gymnasium-robotics"
+    - id: "Ant-v3"
+      provider: "Gymnasium registry compatibility placeholder; moved to gymnasium-robotics"
+      entry_point: "_raise_mujoco_py_error"
+      observation_shape: null
+      action_shape: null
+      action_low: null
+      action_high: null
+      construction: "failed"
+      reset: "not_attempted"
+      error: "ImportError: MuJoCo v2/v3 environments moved to gymnasium-robotics"
+    - id: "Ant-v4"
+      provider: "gymnasium.envs.mujoco.ant_v4:AntEnv"
+      observation_shape: [27]
+      action_shape: [8]
+      action_low: [-1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0]
+      action_high: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+      construction: "ok"
+      reset: "ok (seed=123)"
+    - id: "Ant-v5"
+      provider: "gymnasium.envs.mujoco.ant_v5:AntEnv"
+      observation_shape: [105]
+      action_shape: [8]
+      action_low: [-1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0]
+      action_high: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+      construction: "ok"
+      reset: "ok (seed=123)"
+
+official_td3:
+  authority_status: "UNRESOLVED_NO_PINNED_COMMIT"
+  pinned_commit: null
+  pinned_source_inspected: false
+  behaviors:
+    random_exploration_or_warmup_duration: null
+    exact_learning_start_condition: null
+    environment_step_to_gradient_update_relationship: null
+    gradient_updates_per_training_step: null
+    actor_update_frequency: null
+    critic_target_update_frequency: null
+    actor_target_update_frequency: null
+    tau: null
+    target_update_equation: null
+    within_iteration_ordering: null
+    target_policy_smoothing_noise: null
+    target_noise_clipping: null
+    training_batch_size: null
+    replay_buffer_capacity: null
+    discount_factor: null
+    optimizer_types: null
+    actor_learning_rate: null
+    critic_learning_rate: null
+    actor_architecture: null
+    critic_architecture: null
+    hidden_dimensions: null
+    activation_functions: null
+    action_scaling_and_clipping: null
+    exploration_noise_behavior: null
+    training_environment_seeding: null
+    reset_seeding: null
+    evaluation_environment_seeding: null
+    evaluation_cadence: null
+    evaluation_episodes: null
+    evaluation_action_mode: null
+    evaluation_exploration_noise: null
+    checkpoint_save_load_behavior: null
+  behavior_provenance: >-
+    Every official behavior is unresolved because no intended pinned commit is available for git
+    object inspection. Local-snapshot observations below are explicitly non-authoritative and must
+    not be promoted to frozen official values.
+  local_snapshot_observations_non_authoritative:
+    warmup_steps: {value: 25000, kind: "command-line default", source: "original_td3/main.py:56"}
+    learning_start: {value: "t >= start_timesteps", kind: "runtime condition", source: "original_td3/main.py:137-163"}
+    update_relationship: {value: "one TD3.train call per environment step after learning start", kind: "runtime behavior", source: "original_td3/main.py:137-163"}
+    gradient_updates_per_call: {value: 1, kind: "literal behavior", source: "original_td3/TD3.py:104-152"}
+    actor_update_frequency: {value: 2, kind: "command-line default passed externally", source: "original_td3/main.py:65,100-114; original_td3/TD3.py:137"}
+    critic_target_update_frequency: {value: "every actor update", kind: "derived runtime behavior", source: "original_td3/TD3.py:137-152"}
+    actor_target_update_frequency: {value: "every actor update", kind: "derived runtime behavior", source: "original_td3/TD3.py:137-152"}
+    tau: {value: 0.005, kind: "command-line default passed externally", source: "original_td3/main.py:62,100-106"}
+    target_update_equation: {value: "target = tau * online + (1 - tau) * target", kind: "literal behavior", source: "original_td3/TD3.py:147-152"}
+    within_iteration_ordering:
+      value: ["replay sampling", "target-action calculation", "Bellman-target calculation", "critic zero_grad/backward/step", "conditional actor zero_grad/backward/step", "critic-target update", "actor-target update"]
+      kind: "literal control flow"
+      source: "original_td3/TD3.py:104-152"
+    target_policy_noise: {value: "Normal(0, 0.2 * max_action)", kind: "command-line default plus runtime scaling", source: "original_td3/main.py:63,110-113; original_td3/TD3.py:112-118"}
+    target_noise_clip: {value: "[-0.5 * max_action, 0.5 * max_action]", kind: "command-line default plus runtime scaling", source: "original_td3/main.py:64,110-113; original_td3/TD3.py:112-118"}
+    batch_size: {value: 256, kind: "command-line and method default", source: "original_td3/main.py:60,162-163; original_td3/TD3.py:104"}
+    replay_capacity: {value: 1000000, kind: "constructor literal default", source: "original_td3/utils.py:5-17; original_td3/main.py:124"}
+    discount: {value: 0.99, kind: "command-line default passed externally", source: "original_td3/main.py:61,100-106"}
+    optimizers: {value: "Adam for actor and critic", kind: "literal", source: "original_td3/TD3.py:81-87"}
+    learning_rates: {value: {actor: 0.0003, critic: 0.0003}, kind: "literal", source: "original_td3/TD3.py:81-87"}
+    actor_architecture: {value: "state -> 256 ReLU -> 256 ReLU -> action_dim tanh, multiplied by max_action", kind: "literal", source: "original_td3/TD3.py:14-28"}
+    critic_architecture: {value: "two independent (state,action) -> 256 ReLU -> 256 ReLU -> 1 networks", kind: "literal", source: "original_td3/TD3.py:31-65"}
+    action_scaling_clipping: {value: "actor tanh * max_action; exploration and target actions clip symmetrically to +/-max_action", kind: "literal", source: "original_td3/TD3.py:25-28,116-118; original_td3/main.py:145-148"}
+    exploration_noise: {value: "Gaussian std 0.1 * max_action after warmup; random action-space sampling during warmup", kind: "command-line default and runtime behavior", source: "original_td3/main.py:59,141-148"}
+    training_seeding: {value: "action_space.seed(seed), torch.manual_seed(seed), numpy.random.seed(seed), initial env.reset(seed=seed); later reset() without reseeding", kind: "runtime behavior", source: "original_td3/main.py:89-94,131,165-170"}
+    evaluation: {value: "initial evaluation and every 5000 steps; 10 episodes; deterministic select_action; no exploration noise; first reset seed+100 then reset()", kind: "command-line/function defaults and runtime behavior", source: "original_td3/main.py:14-37,57,126-129,175-180"}
+    checkpointing: {value: "optional save after periodic evaluation; saves actor/critic and optimizer states; load reconstructs targets from loaded online networks", kind: "runtime behavior", source: "original_td3/main.py:66-67,120-122,175-180; original_td3/TD3.py:155-170"}
+
+evaluation:
+  cadence_steps: null
+  episodes: null
+  actions: null
+  exploration_noise: null
+  environment_seed_behavior: null
+  resolution: "UNRESOLVED_PINNED_SOURCE_UNAVAILABLE"
+  specification_requirement: "Mirror the pinned official TD3 evaluation protocol exactly"
+  source: "docs/DRPO_implementation_spec.md:18-20"
+
+solver:
+  required_framework: "CVXPY"
+  required_backend: "CLARABEL"
+  cvxpy_version: null
+  clarabel_version: null
+  cvxpy_import: "failed"
+  clarabel_import: "failed"
+  installed_solvers: null
+  clarabel_listed_by_cvxpy: false
+  smoke_problem:
+    formulation: "minimize square(x - 2) subject to x >= 0"
+    attempted: true
+    status: "not_solved"
+    error: "ModuleNotFoundError: No module named 'cvxpy'"
+  blocker: true
+
+hardware:
+  pytorch_cuda_build_version: "13.0"
+  cuda_available: false
+  cuda_device_count: 0
+  detected_gpu_models: []
+  nvidia_smi_status: "failed"
+  nvidia_smi_error: "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver"
+  driver_version: null
+  driver_reported_cuda_version: null
+  nvcc_available: false
+  cuda_runtime_packages:
+    cuda_toolkit: "13.0.2"
+    nvidia_cuda_runtime_cu13: "13.0.96"
+  note: "CUDA-capable PyTorch build is installed, but no GPU or driver is accessible in this audit session"
+
+provenance:
+  exact_commands:
+    - "pwd"
+    - "rg --files -g 'AGENTS.md' -g 'docs/DRPO_*.md' -g 'configs/**' -g '!original_td3/.git/**' | sort"
+    - "find .. -name AGENTS.md -print"
+    - "wc -l docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md docs/DRPO_theory_unified.md configs/environment_manifest.yaml"
+    - "sed -n '<chunks>' docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md docs/DRPO_theory_unified.md"
+    - "rg -n '<static-field and stage keywords>' docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md"
+    - "sha256sum docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md docs/DRPO_theory_unified.md"
+    - "git -C original_td3 rev-parse --show-toplevel"
+    - "git -C original_td3 remote -v"
+    - "git -C original_td3 rev-parse HEAD"
+    - "git -C original_td3 symbolic-ref -q --short HEAD"
+    - "git -C original_td3 status --porcelain=v2 --branch"
+    - "git -C original_td3 config --get-regexp '^remote\\..*\\.(url|fetch)$'"
+    - "git -C original_td3 remote show origin"
+    - "git -C original_td3 fetch --all --prune"
+    - "git ls-remote --symref https://github.com/sfujim/TD3.git HEAD refs/heads/*"
+    - "ls -ld original_td3"
+    - "find original_td3 -maxdepth 2 -printf '%y %p\\n' | sort"
+    - "nl -ba original_td3/main.py"
+    - "nl -ba original_td3/TD3.py"
+    - "nl -ba original_td3/utils.py"
+    - "sha256sum original_td3/main.py original_td3/TD3.py original_td3/utils.py"
+    - "stat -c '%n | size=%s | mtime=%y | mode=%A' original_td3 original_td3/main.py original_td3/TD3.py original_td3/utils.py"
+    - "conda run -n jiseok python -c '<sys.version, imports, importlib.metadata versions, torch CUDA APIs>'"
+    - "conda run -n jiseok python -c '<cvxpy installed_solvers and deterministic CLARABEL smoke problem>'"
+    - "conda run -n jiseok python -c '<Gymnasium registry enumeration, make, space inspection, reset(seed=123), close>'"
+    - "conda run -n jiseok python -m pip list --format=freeze"
+    - "conda run -n jiseok conda list --json"
+    - "nvidia-smi --query-gpu=name,driver_version,cuda_version --format=csv,noheader"
+    - "nvidia-smi"
+    - "command -v nvcc && nvcc --version"
+    - "uname -a"
+    - "date --iso-8601=seconds"
+    - "realpath . docs/DRPO_implementation_spec.md docs/DRPO_pilot_protocol.md docs/DRPO_theory_unified.md original_td3"
+  source_locations:
+    binding_static_fields: "docs/DRPO_implementation_spec.md:14-20"
+    training_batch_default: "docs/DRPO_implementation_spec.md:523"
+    solver_requirement: "docs/DRPO_implementation_spec.md:569-812"
+    tier_and_stage_gates: "docs/DRPO_implementation_spec.md:907-979; docs/DRPO_pilot_protocol.md:35-39"
+    local_snapshot_main: "original_td3/main.py:1-180"
+    local_snapshot_algorithm: "original_td3/TD3.py:14-170"
+    local_snapshot_replay: "original_td3/utils.py:5-40"
+
+unresolved_fields:
+  - "Official TD3 repository identity from configured Git metadata"
+  - "Configured remote names and URLs"
+  - "Official remote correspondence to github.com/sfujim/TD3"
+  - "Local TD3 HEAD full commit hash"
+  - "Current TD3 branch or detached-HEAD state"
+  - "Staged, unstaged, and untracked repository status"
+  - "Repository cleanliness"
+  - "Latest fetched commit at official remote default-branch HEAD"
+  - "Intended pinned TD3 reference commit"
+  - "All authoritative pinned-TD3 algorithm behaviors and their source provenance"
+  - "All dependencies imported by the intended pinned TD3 source"
+  - "Environment API required by the intended pinned TD3 source"
+  - "Exact Walker2d environment ID"
+  - "Exact Ant environment ID"
+  - "Pinned official TD3 evaluation protocol"
+  - "CVXPY version"
+  - "CLARABEL version"
+  - "CLARABEL smoke-solver status"
+  - "Detected GPU model and NVIDIA driver/runtime report"
+
+blocking_issues:
+  - id: "B001_NOT_A_GIT_REPOSITORY"
+    detail: "./original_td3 contains source files but no Git repository metadata"
+  - id: "B002_PIN_UNRESOLVED"
+    detail: "No fetched official default-branch commit exists in the supplied checkout; advertised remote hash cannot satisfy the pin definition"
+  - id: "B003_REPOSITORY_IDENTITY_AND_CLEANLINESS_UNVERIFIABLE"
+    detail: "Remote identity, HEAD, branch/index/worktree status, and cleanliness cannot be audited"
+  - id: "B004_PINNED_SOURCE_UNAVAILABLE"
+    detail: "Authoritative TD3 behavior and dependency audit cannot be performed with git show on an intended pinned commit"
+  - id: "B005_LOCAL_SNAPSHOT_INCOMPLETE"
+    detail: "local main.py imports OurDDPG and DDPG, but those modules are absent"
+  - id: "B006_GYM_MISSING"
+    detail: "gym fails to import; this blocks any pinned source that requires Gym"
+  - id: "B007_ENVIRONMENT_IDS_AMBIGUOUS"
+    detail: "Gymnasium v4 and v5 both construct/reset for Walker2d and Ant, while the pinned source/API is unresolved"
+  - id: "B008_CVXPY_MISSING"
+    detail: "cvxpy fails to import"
+  - id: "B009_CLARABEL_MISSING"
+    detail: "clarabel fails to import and cannot be verified through cvxpy.installed_solvers()"
+  - id: "B010_SOLVER_SMOKE_FAILED"
+    detail: "Required deterministic CLARABEL smoke problem could not be solved because CVXPY is absent"
+  - id: "B011_GPU_UNAVAILABLE"
+    detail: "torch.cuda.is_available() is false and nvidia-smi cannot communicate with the NVIDIA driver"
+
+audit_status: "BLOCKED"
